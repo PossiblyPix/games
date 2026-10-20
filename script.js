@@ -120,7 +120,7 @@ function renderGames(query = "") {
     const gameCards = filteredGames.map((game, index) => {
         const card = document.createElement("a");
         card.className = "game-card";
-        card.href = `https://possiblypix.github.io/games/${game.slug}`;
+        card.href = `/${game.slug}`;
         card.target = "_blank";
         card.rel = "noopener noreferrer";
         card.style.setProperty("--card-index", index);
